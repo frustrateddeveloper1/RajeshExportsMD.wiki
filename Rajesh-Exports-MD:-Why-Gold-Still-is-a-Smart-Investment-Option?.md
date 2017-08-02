@@ -1,0 +1,12 @@
+Gold has been a valuable item since ages. People buy gold as a security to their future. But what makes gold such a powerful asset? According to Rajesh Mehta, the Managing Director of India’s biggest gold manufacturing firm Rajesh Exports, there is no other commodity in the world that enjoys universal acceptability and marketability like gold. He says, “There is no doubt that gold is the strongest indicator of wealth and prosperity. If you look closely, it is probably the only investment option that has retained its charm through the centuries”. 
+
+Let’s delve deeper and understand why gold is actually a ‘golden’ investment opportunity.
+
+To start with, the value of gold rises with increase in the cost of living. Thus, higher the inflation, costlier is the gold that you own. Moreover, investment experts often recommend balancing out financial risks by relying on a diverse investment portfolio. Gold plays an important role here. It is perhaps the only asset that provides safety against market volatility.In addition, gold is known for being an extremely liquid asset. Because the demand for gold is always high, trading it during emergencies can command a good value, thereby offering investors the flexibility of relying on it even in the most testing times.
+
+Another significant aspect that **Rajesh Exports MD Rajesh Mehta points out** is that gold protects investors whenever there is currency devaluation. Gold is a tangible asset that cannot lose its value, unlike even the strongest of currencies. Hence, this ‘crisis commodity’ often sails investors through the most challenging financial uncertainties.
+
+Not to miss, in a country like India, gold has a deep-rooted cultural significance. It evokes emotions and becomes an inevitable part of religious ceremonies and occasions. And big gold players like Rajesh Exports Limited (REL), Malabar Gold & Diamonds, and Tribhovandas Bhimji Zaveri totally understand that. These gold giants make it easier for buyers to invest in different forms of gold, be it coins, bars, or jewelry. Moreover, they often come up with mediums like Exchange Traded Funds, Gold Funds, E-Gold, and Gold Savings Accounts to provide flexibility and ease of owning gold to buyers.
+
+It can certainly be said that gold is a smart investment choice.In Rajesh Mehta’s words, “Gold has a great future, and there are no chances of it fading away and becoming just another useful metal.”
+
